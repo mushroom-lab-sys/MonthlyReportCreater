@@ -3,7 +3,7 @@
   "productName": "MonthlyReportCreater",
   "mainBinaryName": "MonthlyReportCreater",
   "version": "0.1.0",
-  "identifier": "com.mushroomlab.monthlyreportcreater.mock",
+  "identifier": "com.mushroomlab.monthlyreportcreater",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:1421",

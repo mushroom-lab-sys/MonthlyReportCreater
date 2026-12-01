@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    mock_lib::run()
+    monthly_report_creater_lib::run()
 }

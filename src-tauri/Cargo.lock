@@ -2391,7 +2391,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "mock"
+name = "monthly-report-creater"
 version = "0.1.0"
 dependencies = [
  "chrono",
