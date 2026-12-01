@@ -30,3 +30,7 @@ dist-ssr
 
 # Rust (CARGO_TARGET_DIR を設定していない環境向け)
 target/
+
+# 作業ルール・仕様メモは公開しない(手元にだけ置く)
+CLAUDE.md
+docs/
