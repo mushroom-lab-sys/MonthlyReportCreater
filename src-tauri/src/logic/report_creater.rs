@@ -230,3 +230,11 @@ mod tests {
         assert_eq!(apply_yyyymm_to_file_name("月報.xlsx", 2026, 3), "月報.xlsx");
     }
 }
+
+#[cfg(test)]
+#[path = "report_creater_date_tests.rs"]
+mod date_tests;
+
+#[cfg(test)]
+#[path = "report_creater_flow_tests.rs"]
+mod flow_tests;

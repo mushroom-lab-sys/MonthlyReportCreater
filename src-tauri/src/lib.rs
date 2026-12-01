@@ -6,6 +6,8 @@ mod errors;
 mod frontend_error;
 mod interfaces;
 mod logic;
+#[cfg(test)]
+mod test_support;
 
 use std::path::PathBuf;
 

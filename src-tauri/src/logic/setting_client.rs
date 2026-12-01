@@ -168,3 +168,7 @@ impl SettingClient {
         Ok(())
     }
 }
+
+#[cfg(test)]
+#[path = "setting_client_tests.rs"]
+mod tests;

@@ -93,3 +93,7 @@ impl SettingValidation {
         }
     }
 }
+
+#[cfg(test)]
+#[path = "setting_validation_tests.rs"]
+mod tests;
